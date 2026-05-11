@@ -198,7 +198,7 @@ function App() {
     if (!token) return;
 
     const ws = new WebSocket(
-      `wss://chatnow-8hcf.onrender.com//ws/${currentRoom}?token=${token}`
+      `wss://chatnow-8hcf.onrender.com/ws/${currentRoom}?token=${token}`
     );
 
     ws.onopen = () => {
