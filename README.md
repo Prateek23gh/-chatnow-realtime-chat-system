@@ -564,18 +564,3 @@ ws://
 ```
 
 ---
-
-# Resume Highlights
-
-## Key Highlights
-
-* Built a production-style realtime chat platform using FastAPI, React, Redis, MongoDB, Docker, and WebSockets.
-* Implemented distributed realtime messaging architecture using Redis Pub/Sub.
-* Deployed full-stack application using Render, Vercel, MongoDB Atlas, and Upstash Redis.
-* Configured Nginx reverse proxying and secure websocket communication.
-
----
-
-# License
-
-MIT License
