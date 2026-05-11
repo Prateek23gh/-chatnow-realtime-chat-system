@@ -92,7 +92,7 @@ function App() {
     try {
 
       const response = await axios.post(
-        "/api/auth/login",
+        "${import.meta.env.VITE_API_URL}/auth/login",
         {
           email,
           password
@@ -137,7 +137,7 @@ function App() {
     try {
 
       const response = await axios.get(
-        '/api/presence/online-users'
+        '${import.meta.env.VITE_API_URL}/presence/online-users'
       );
 
       setOnlineUsers(
@@ -160,7 +160,7 @@ function App() {
         setMessages([]);
 
         const response = await axios.get(
-          `/api/messages/${currentRoom}`
+          `${import.meta.env.VITE_API_URL}/messages/${currentRoom}`
         );
 
         setMessages(
