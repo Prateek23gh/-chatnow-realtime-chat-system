@@ -137,7 +137,7 @@ function App() {
     try {
 
       const response = await axios.get(
-        '${import.meta.env.VITE_API_URL}/presence/online-users'
+        `${import.meta.env.VITE_API_URL}/presence/online-users`
       );
 
       setOnlineUsers(
